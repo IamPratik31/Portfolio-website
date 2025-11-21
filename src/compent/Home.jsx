@@ -20,6 +20,7 @@ export function Home() {
 
         <div className="text-[30px] md:text-[50px] pt-4">Frontend Developer!</div>
       </div>
+      
        
       <div className="mt-[100px] lg:mt-[200px] lg:ml-[50px] mx-auto flex-shrink-0  md:pr-[100px]">
         <img src={img3} alt="Logo" className="max-w-full h-auto" />
